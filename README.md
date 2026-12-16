@@ -1,26 +1,32 @@
-# Fresh Food Shop Website — Practice Concept
+# ProteinHub — Fresh Food Shop Website (Practice Concept)
+
+A multi-page front-end concept for a fresh-food / protein shop, built with HTML, CSS and JavaScript.
 
 **Live demo:** https://sajidmahmud24k-ai.github.io/proteinhub/
 
-A multi-page static front-end concept for a fresh-food / protein shop, built with HTML, CSS and JavaScript (Bootstrap).
+> **Self-initiated practice concept — not client work. No real orders, payments, or login.** This demo was made for learning and portfolio purposes. It is not a real shop: there is no backend, no account system and no online payment.
 
-> **Practice concept — not client work.** This demo was made for learning and portfolio purposes. It is not a real shop: there is no backend, no account system and no online payment.
+## Features
 
-## What to click
-
-- **Shop** — browse the product range by category, search, and open a product.
-- **Cart / Wishlist** — add items. The cart and wishlist are saved in your browser only (localStorage).
-- **Gallery, FAQ, About, Contact** — see the other pages of the concept.
+- **Home page** — hero section with video, "Pick your protein" and "Popular right now" product sections, quality/care section, and a four-step ordering guide.
+- **Shop** — browse the product range by category, search products, and open a product page.
+- **Cart & wishlist** — add items to the cart or wishlist; both are saved in your browser only (localStorage).
 - **Checkout** — composes an order message for WhatsApp. No payment is taken on this site.
-- **Login / Sign up** — front-end only, for layout demonstration. No real account is created.
+- **Gallery, FAQ, About, Contact** — extra pages that complete the shop concept.
+- **Login / sign up** — front-end layout only, for demonstration. No real account is created.
+- **Responsive layout** — works on desktop, tablet and mobile.
 
-## What it shows
+## Tech
 
-- Responsive multi-page layout (desktop, tablet, mobile)
-- Product catalogue with category filters and search
-- Cart and wishlist saved in the browser
-- Hero video, gallery and FAQ sections
+- HTML
+- CSS (Bootstrap 5)
+- JavaScript (vanilla, with localStorage for cart/wishlist)
 
-## Built with
+## How to view
 
-HTML, CSS, JavaScript, Bootstrap 5.
+- **Online:** open the live demo — https://sajidmahmud24k-ai.github.io/proteinhub/
+- **Locally:** download or clone this repository and open `index.html` in a browser (or serve the folder with any static file server, e.g. `python3 -m http.server`).
+
+## Hire me
+
+I fix HTML/CSS layout and mobile responsive issues and build simple responsive landing pages. Hire me on Fiverr: https://www.fiverr.com/sajidmahmud24k
