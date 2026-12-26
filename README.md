@@ -30,3 +30,16 @@ A multi-page front-end concept for a fresh-food / protein shop, built with HTML,
 ## Hire me
 
 I fix HTML/CSS layout and mobile responsive issues and build simple responsive landing pages. Hire me on Fiverr: https://www.fiverr.com/sajidmahmud24k
+
+## Folder guide
+
+- `index.html` — home page; the other root `.html` files are the site's
+  pages (`shop.html`, `cart.html`, `wishlist.html`, `gallery.html`,
+  `faq.html`, `about.html`, `contact.html`, `login.html`, `signup.html`)
+- `assets/` — product and page images/video
+- `css/` — the site's own stylesheets
+- `js/` — the site's own scripts (cart/wishlist in localStorage)
+- `bootstrap-5.3.8-dist/` — the Bootstrap 5.3.8 library files, kept in the
+  repo so the pages work without a CDN. This is third-party library code,
+  not Sajid's own code; do not edit it by hand.
+- `README.md` — this file
