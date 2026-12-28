@@ -43,3 +43,8 @@ I fix HTML/CSS layout and mobile responsive issues and build simple responsive l
   repo so the pages work without a CDN. This is third-party library code,
   not Sajid's own code; do not edit it by hand.
 - `README.md` — this file
+
+## Branch
+
+The live website is served from the `main` branch — everything current
+is on `main`.
